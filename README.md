@@ -1,6 +1,7 @@
 # Timesheet Frontend App
 
 A web application for managing timesheets, built with Next.js. This app allows users to create timesheets, add time entries, and track total costs and hours worked.
+NOTE: Full CRUD was not implemented. This project is an example only.
 
 ## Features
 
